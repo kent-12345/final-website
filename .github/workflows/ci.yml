@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up runtime
+        # Replace with actions/setup-node, actions/setup-python, shivammathur/setup-php, etc.
+        run: echo "Configure your language runtime here"
+
+      - name: Install dependencies
+        run: echo "Install dependencies (e.g., npm ci, pip install -r requirements.txt, composer install)"
+
+      - name: Run linter and tests
+        run: echo "Run lint and test commands"
