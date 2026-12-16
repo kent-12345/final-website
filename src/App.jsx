@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import './App.css';
 // import heroImg from './assets/hero.png'; // Uncomment if hero.png is in src/assets/
 
